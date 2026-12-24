@@ -1,0 +1,11 @@
+{
+  "voice":{"engine":null,"voiceId":null,"speed":1,"language":"id-ID","status":"DRAF TANPA VO","target":"Pria 21–25 tahun, hangat, jelas, akrab, sedikit jahil. Satu pembicara. Baca arahan emosi sebagai petunjuk saja. Jangan baca label.","record":"Rekam satu WAV per slot, 48 kHz, ruangan tenang. Pertahankan awal dan akhir suku kata. Sisakan 30–80 ms sebelum kata awal dan sekitar 70 ms sesudah kata akhir. Hook alternatif terpisah."},
+  "moods":{
+    "galau":{"background":"04-Latar/Kafe-Hujan.png","tint":"#051432","opacity":0.12,"accent":"#ffcb87","filter":"none","motion":"gerimis","speed":0.65,"direction":"Kafe malam biru, pipi hangat dari layar, tatap sebentar lalu ragu. Tahan sebelum kembali."},
+    "nostalgia":{"background":"04-Latar/Kereta-Pagi.png","tint":"#c75638","opacity":0.32,"accent":"#ffd192","filter":"sepia(40%)","motion":"kaca","speed":1.2,"direction":"Kereta pagi diberi warna senja. Tiang lewat cepat, bukit lambat, refleksi jendela."},
+    "romantis":{"background":"04-Latar/Kereta-Pagi.png","tint":"#ffb953","opacity":0.33,"accent":"#ffd4ac","filter":"sepia(36%) saturate(138%)","motion":"angin","speed":0.84,"direction":"Sore keemasan, ujung syal tertiup. Hindari tatapan lalu senyum."},
+    "energik":{"background":"04-Latar/Kereta-Pagi.png","tint":"#008cc1","opacity":0.22,"accent":"#97fbea","filter":"saturate(175%) brightness(116%)","motion":"kota","speed":1.6,"direction":"Siluet kota cerah sebagai lapisan vektor. Bahu dan alis menekankan cue manual di setiap cut."},
+    "komedi":{"background":"04-Latar/Jendela-Malam.png","tint":"#ffce89","opacity":0.31,"accent":"#ffe177","filter":"brightness(185%)","motion":"punch","speed":1,"direction":"Kamar diterangkan, tatapan kamera, jeda dan satu punch-in di reaksi akhir."},
+    "tenang":{"background":"04-Latar/Jendela-Malam.png","tint":"#9bbeda","opacity":0.34,"accent":"#d9edff","filter":"brightness(135%)","motion":"subuh","speed":0.35,"direction":"Subuh di jendela, napas pelan, cahaya lembut. Biarkan jeda hening."}
+  }
+}

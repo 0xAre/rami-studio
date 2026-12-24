@@ -1,0 +1,28 @@
+{
+  "id":"01", "theme":"Kangen, tapi takut ganggu", "mood":"galau", "rig":"02-Layer",
+  "brief":"Rami, 22, pencinta musik, cerita ke satu teman di seberang meja. Hampir menelepon seseorang malam ini. Tahan jari di atas tombol, lalu kembali tanpa menelepon.",
+  "hook":"A4", "alt":"A1", "demo":true,
+  "vo":{
+    "hook":{"file":null,"seconds":3.1,"read":"Ke satu teman. Berhenti sebentar setelah kangen, turun di ganggu."},
+    "alt":{"file":null,"seconds":3.7,"read":"Pelankan setelah kontaknya. Jangan buru-buru di nelpon."},
+    "intro":{"file":null,"seconds":2.4,"text":"Dalam bahasa Inggris, kira-kira begini.","read":"Seperti mau nunjukin sesuatu di HP."},
+    "bridge":{"file":null,"seconds":2.4,"text":"Kalau diungkapin dalam bahasa Arab…","read":"Tatap lagi penonton, sisakan napas di ujung."},
+    "end":{"file":null,"seconds":2.1,"text":"Ujung-ujungnya, nggak jadi nelpon.","read":"Senyum kecil, nada turun tanpa mendesah."}
+  },
+  "music":{
+    "x":{"language":"en","label":"Inggris","file":null,"offset":0,"seconds":7.2,"phrases":[{"at":0,"text":"I almost called you.","id":"Aku hampir meneleponmu."}]},
+    "y":{"language":"ar","label":"Arab","file":null,"offset":0,"seconds":8.4,"phrases":[{"at":0,"text":"أَشْتَاقُ إِلَيْكِ،","id":"Aku kangen,"},{"at":4.2,"text":"لَكِنِّي أَخْشَى أَنْ أُزْعِجَكِ","id":"tapi takut mengganggumu."}]}
+  },
+  "shots":[
+    {"cue":"hook","at":0,"purpose":"Ajak penonton mengakui ragu","gaze":"kamera","gesture":"angkat","prop":"hp","camera":[0.99,458,1475],"light":1,"cut":"langsung","pose":{"Mata":"terbuka","Alis":"mikir","Mulut":"diam"},"tilt":-2,"endPose":"HP sejajar pipi"},
+    {"cue":"intro","at":0,"purpose":"Alihkan perhatian ke ikon telepon","gaze":"ponsel","gesture":"dekatkan","prop":"hp","camera":[0.72,400,1470],"light":0.9,"cut":"medium","pose":{"Mata":"lirik","Alis":"naik","Mulut":"diam"},"tilt":4,"endPose":"kepala miring ke HP"},
+    {"cue":"x","at":0,"purpose":"Hampir menelepon pada petikan pertama","gaze":"tombol","gesture":"tahan","prop":"insert","camera":[1,490,1110],"light":1,"cut":"detail layar","pose":{"Mata":"lirik","Alis":"mikir","Mulut":"diam"},"tilt":4,"endPose":"ibu jari berhenti sebelum menyentuh"},
+    {"cue":"x","at":0.375,"purpose":"Senyum sempat muncul","gaze":"ponsel","gesture":"diam","prop":"hp","camera":[0.87,378,1490],"light":0.9,"cut":"balik wajah","pose":{"Mata":"lirik","Alis":"mikir","Mulut":"senyum"},"tilt":3,"endPose":"ragu"},
+    {"cue":"x","at":0.75,"purpose":"Senyum hilang saat frasa turun","gaze":"bawah","gesture":"diam","prop":"hp","camera":[0.87,378,1490],"light":0.8,"cut":"kedip","pose":{"Mata":"redup","Alis":"galau","Mulut":"diam"},"tilt":5,"endPose":"menahan napas"},
+    {"cue":"bridge","at":0,"purpose":"Kembali bicara ke teman","gaze":"kamera","gesture":"diam","prop":"hp","camera":[0.8,410,1460],"light":0.8,"cut":"jeda","pose":{"Mata":"terbuka","Alis":"santai","Mulut":"diam"},"tilt":-2,"endPose":"kontak mata"},
+    {"cue":"y","at":0,"purpose":"Mengaku kangen","gaze":"bawah","gesture":"turun","prop":"hp","camera":[0.7,427,1460],"light":0.65,"cut":"petikan awal","pose":{"Mata":"redup","Alis":"galau","Mulut":"diam"},"tilt":3,"endPose":"bahu turun"},
+    {"cue":"y","at":0.5,"purpose":"Takut mengganggu, melepas niat","gaze":"pejam","gesture":"redup","prop":"hp","camera":[0.75,427,1475],"light":0.23,"cut":"frasa kedua","pose":{"Mata":"pejam","Alis":"santai","Mulut":"diam"},"tilt":5,"endPose":"pasrah tanpa air mata"},
+    {"cue":"end","at":0,"purpose":"Kembali tanpa memanggil","gaze":"tombol kembali","gesture":"kembali","prop":"insert","camera":[0.93,490,1090],"light":0.52,"cut":"detail keputusan","pose":{"Mata":"redup","Alis":"santai","Mulut":"diam"},"tilt":2,"endPose":"layar kontak tertutup"},
+    {"cue":"end","at":0.48,"purpose":"Bayar pertanyaan pembuka","gaze":"kamera","gesture":"lega","prop":"hp","camera":[0.99,458,1475],"light":0.42,"cut":"balik wajah","pose":{"Mata":"terbuka","Alis":"mikir","Mulut":"senyum"},"tilt":-2,"endPose":"kembali ke penonton"}
+  ]
+}

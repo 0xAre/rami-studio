@@ -1,0 +1,19 @@
+{
+  "fps": 30,
+  "duration": 12,
+  "audio": "assets/Rami-Instrumental.wav",
+  "offset": 0,
+  "locale": "id",
+  "lines": [
+    {"at":0, "arabicAt":1.55, "latin":"Diam-diam, aku merindukanmu.", "arabic":"أَشْتَاقُ إِلَيْكِ فِي صَمْتٍ"},
+    {"at":5.95, "arabicAt":7.5, "latin":"Bahkan di tengah keramaian.", "arabic":"حَتَّى وَسْطَ الزِّحَامِ"}
+  ],
+  "poses":[
+    {"at":0,"eyes":"lirik","brow":"mikir","mouth":"diam","tilt":-2},
+    {"at":1.7,"eyes":"terbuka","brow":"santai","mouth":"diam","tilt":1},
+    {"at":3.7,"eyes":"redup","brow":"galau","mouth":"sedih","tilt":5},
+    {"at":6.05,"eyes":"pejam","brow":"galau","mouth":"diam","tilt":2},
+    {"at":8.3,"eyes":"pejam","brow":"santai","mouth":"senyum","tilt":-3},
+    {"at":10.1,"eyes":"terbuka","brow":"santai","mouth":"senyum","tilt":0}
+  ]
+}

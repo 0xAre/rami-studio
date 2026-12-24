@@ -1,0 +1,938 @@
+[
+    {
+        "archive":  "Rami-Final-AI.zip",
+        "entry":  "Rami/00-Prompt-Video.txt",
+        "bytes":  4518,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-AI.zip",
+        "entry":  "Rami/05-Referensi/Tubuh-Samping.png",
+        "bytes":  217091,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-AI.zip",
+        "entry":  "Rami/05-Referensi/Mikir-Putih.png",
+        "bytes":  319379,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-AI.zip",
+        "entry":  "Rami/05-Referensi/Senyum-Putih.png",
+        "bytes":  320642,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-AI.zip",
+        "entry":  "Rami/05-Referensi/Tubuh-Belakang.png",
+        "bytes":  260774,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-AI.zip",
+        "entry":  "Rami/05-Referensi/Rami-4-Arah.png",
+        "bytes":  1223915,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-AI.zip",
+        "entry":  "Rami/05-Referensi/Tubuh-Depan.png",
+        "bytes":  293661,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-AI.zip",
+        "entry":  "Rami/05-Referensi/Rami-Sheet.png",
+        "bytes":  738350,
+        "extracted":  "referensi/Rami-Sheet.png"
+    },
+    {
+        "archive":  "Rami-Final-AI.zip",
+        "entry":  "Rami/05-Referensi/Rami-Konsep.png",
+        "bytes":  1196000,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-AI.zip",
+        "entry":  "Rami/05-Referensi/Dengerin-Putih.png",
+        "bytes":  318247,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-AI.zip",
+        "entry":  "Rami/05-Referensi/Galau-Putih.png",
+        "bytes":  319988,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-AI.zip",
+        "entry":  "Rami/05-Referensi/Tubuh-Serong.png",
+        "bytes":  278236,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-AI.zip",
+        "entry":  "Rami/08-Frame-AI/02-Kereta-A.png",
+        "bytes":  1304254,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-AI.zip",
+        "entry":  "Rami/08-Frame-AI/04-Cerita-A.png",
+        "bytes":  1304111,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-AI.zip",
+        "entry":  "Rami/08-Frame-AI/05-Kenangan-B.png",
+        "bytes":  1474245,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-AI.zip",
+        "entry":  "Rami/08-Frame-AI/04-Cerita-B.png",
+        "bytes":  1304033,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-AI.zip",
+        "entry":  "Rami/08-Frame-AI/06-Lega-A.png",
+        "bytes":  1340036,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-AI.zip",
+        "entry":  "Rami/08-Frame-AI/03-Reff-B.png",
+        "bytes":  1309712,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-AI.zip",
+        "entry":  "Rami/08-Frame-AI/06-Lega-B.png",
+        "bytes":  1342581,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-AI.zip",
+        "entry":  "Rami/08-Frame-AI/01-Hujan-A.png",
+        "bytes":  1466460,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-AI.zip",
+        "entry":  "Rami/08-Frame-AI/01-Hujan-B.png",
+        "bytes":  1469964,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-AI.zip",
+        "entry":  "Rami/08-Frame-AI/02-Kereta-B.png",
+        "bytes":  1304111,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-AI.zip",
+        "entry":  "Rami/08-Frame-AI/05-Kenangan-A.png",
+        "bytes":  1469964,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-AI.zip",
+        "entry":  "Rami/08-Frame-AI/03-Reff-A.png",
+        "bytes":  1309020,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/03-Gerak/Dada.mov",
+        "bytes":  27089389,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/03-Gerak/Galau.mov",
+        "bytes":  25266261,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/03-Gerak/Headphone.mov",
+        "bytes":  26758726,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/03-Gerak/Musik.mov",
+        "bytes":  27396412,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/03-Gerak/Ngobrol.mov",
+        "bytes":  25618918,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/03-Gerak/Santai.mov",
+        "bytes":  24820458,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/01-Ekspresi/15-Dengerin.png",
+        "bytes":  316225,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/01-Ekspresi/01-Mikir.png",
+        "bytes":  317220,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/01-Ekspresi/12-Nyanyi.png",
+        "bytes":  323154,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/01-Ekspresi/16-Bersenandung.png",
+        "bytes":  317800,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/01-Ekspresi/02-Galau.png",
+        "bytes":  317439,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/01-Ekspresi/07-Curiga.png",
+        "bytes":  316410,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/01-Ekspresi/20-Seka-air-mata.png",
+        "bytes":  334577,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/01-Ekspresi/19-Renung.png",
+        "bytes":  307178,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/01-Ekspresi/08-Kesal.png",
+        "bytes":  317094,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/01-Ekspresi/11-Bicara.png",
+        "bytes":  318960,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/01-Ekspresi/10-Lega.png",
+        "bytes":  318356,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/01-Ekspresi/09-Datar.png",
+        "bytes":  315442,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/01-Ekspresi/13-Menangis.png",
+        "bytes":  322161,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/01-Ekspresi/04-Senyum.png",
+        "bytes":  318208,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/01-Ekspresi/03-Menghayati.png",
+        "bytes":  319640,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/01-Ekspresi/18-Pasang.png",
+        "bytes":  337504,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/01-Ekspresi/06-Kaget.png",
+        "bytes":  324183,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/01-Ekspresi/14-Menoleh.png",
+        "bytes":  318388,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/01-Ekspresi/17-Tersentuh.png",
+        "bytes":  330057,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/01-Ekspresi/05-Ketawa.png",
+        "bytes":  323227,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/03-Gerak/Layar-Hijau/Santai.mp4",
+        "bytes":  677943,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/03-Gerak/Layar-Hijau/Galau.mp4",
+        "bytes":  745619,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/03-Gerak/Layar-Hijau/Headphone.mp4",
+        "bytes":  755863,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/03-Gerak/Layar-Hijau/Ngobrol.mp4",
+        "bytes":  788908,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/03-Gerak/Layar-Hijau/Dada.mp4",
+        "bytes":  908086,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/03-Gerak/Layar-Hijau/Musik.mp4",
+        "bytes":  911807,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/05-Referensi/Tubuh-Samping.png",
+        "bytes":  217091,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/05-Referensi/Mikir-Putih.png",
+        "bytes":  319379,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/05-Referensi/Senyum-Putih.png",
+        "bytes":  320642,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/05-Referensi/Tubuh-Belakang.png",
+        "bytes":  260774,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/05-Referensi/Rami-4-Arah.png",
+        "bytes":  1223915,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/05-Referensi/Tubuh-Depan.png",
+        "bytes":  293661,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/05-Referensi/Rami-Sheet.png",
+        "bytes":  738350,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/05-Referensi/Rami-Konsep.png",
+        "bytes":  1196000,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/05-Referensi/Dengerin-Putih.png",
+        "bytes":  318247,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/05-Referensi/Galau-Putih.png",
+        "bytes":  319988,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/05-Referensi/Tubuh-Serong.png",
+        "bytes":  278236,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/08-Frame-AI/02-Kereta-A.png",
+        "bytes":  1304254,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/08-Frame-AI/04-Cerita-A.png",
+        "bytes":  1304111,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/08-Frame-AI/05-Kenangan-B.png",
+        "bytes":  1474245,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/08-Frame-AI/04-Cerita-B.png",
+        "bytes":  1304033,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/08-Frame-AI/06-Lega-A.png",
+        "bytes":  1340036,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/08-Frame-AI/03-Reff-B.png",
+        "bytes":  1309712,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/08-Frame-AI/06-Lega-B.png",
+        "bytes":  1342581,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/08-Frame-AI/01-Hujan-A.png",
+        "bytes":  1466460,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/08-Frame-AI/01-Hujan-B.png",
+        "bytes":  1469964,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/08-Frame-AI/02-Kereta-B.png",
+        "bytes":  1304111,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/08-Frame-AI/05-Kenangan-A.png",
+        "bytes":  1469964,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/08-Frame-AI/03-Reff-A.png",
+        "bytes":  1309020,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/00-Katalog.png",
+        "bytes":  755160,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/00-Mulai-Di-Sini.txt",
+        "bytes":  3864,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/04-Latar/Kereta-Pagi.png",
+        "bytes":  1328860,
+        "extracted":  "04-Latar/Kereta-Pagi.png"
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/04-Latar/Kafe-Hujan.png",
+        "bytes":  1542202,
+        "extracted":  "04-Latar/Kafe-Hujan.png"
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/04-Latar/Jendela-Malam.png",
+        "bytes":  1446127,
+        "extracted":  "04-Latar/Jendela-Malam.png"
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/06-Brand/Avatar-Rami.png",
+        "bytes":  172050,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/06-Brand/Avatar-Musik.png",
+        "bytes":  170812,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/00-Prompt-Video.txt",
+        "bytes":  4518,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/07-Video/Rami-Instrumental.wav",
+        "bytes":  2304078,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/07-Video/Rami-Tanpa-Teks.mp4",
+        "bytes":  3801690,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/07-Video/Tiga-Menit.srt",
+        "bytes":  177,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/07-Video/Rami-Tiga-Menit.mp4",
+        "bytes":  4351482,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/02-Layer/Dasar.png",
+        "bytes":  310282,
+        "extracted":  "02-Layer/Dasar.png"
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/02-Layer/Tanpa-Mulut.png",
+        "bytes":  315798,
+        "extracted":  "02-Layer/Tanpa-Mulut.png"
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/02-Layer/Headphone-Telinga.png",
+        "bytes":  89806,
+        "extracted":  "02-Layer/Headphone-Telinga.png"
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/02-Layer/Tangan/Dada.png",
+        "bytes":  62247,
+        "extracted":  "02-Layer/Tangan/Dada.png"
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/02-Layer/Tangan/Headphone.png",
+        "bytes":  84098,
+        "extracted":  "02-Layer/Tangan/Headphone.png"
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/02-Layer/Tangan/AirMata.png",
+        "bytes":  69258,
+        "extracted":  "02-Layer/Tangan/AirMata.png"
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/02-Layer/Tangan/Dagu.png",
+        "bytes":  70898,
+        "extracted":  "02-Layer/Tangan/Dagu.png"
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/02-Layer/Kepala.png",
+        "bytes":  131509,
+        "extracted":  "02-Layer/Kepala.png"
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/02-Layer/Headphone-Leher.png",
+        "bytes":  77679,
+        "extracted":  "02-Layer/Headphone-Leher.png"
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/02-Layer/Rami-Leher.svg",
+        "bytes":  11062,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/02-Layer/Badan.png",
+        "bytes":  163620,
+        "extracted":  "02-Layer/Badan.png"
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/02-Layer/Alis/galau.png",
+        "bytes":  17863,
+        "extracted":  "02-Layer/Alis/galau.png"
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/02-Layer/Alis/naik.png",
+        "bytes":  17901,
+        "extracted":  "02-Layer/Alis/naik.png"
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/02-Layer/Alis/santai.png",
+        "bytes":  18088,
+        "extracted":  "02-Layer/Alis/santai.png"
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/02-Layer/Alis/kesal.png",
+        "bytes":  17935,
+        "extracted":  "02-Layer/Alis/kesal.png"
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/02-Layer/Alis/datar.png",
+        "bytes":  16864,
+        "extracted":  "02-Layer/Alis/datar.png"
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/02-Layer/Alis/mikir.png",
+        "bytes":  17765,
+        "extracted":  "02-Layer/Alis/mikir.png"
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/02-Layer/Mulut/sedih.png",
+        "bytes":  16623,
+        "extracted":  "02-Layer/Mulut/sedih.png"
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/02-Layer/Mulut/o.png",
+        "bytes":  18163,
+        "extracted":  "02-Layer/Mulut/o.png"
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/02-Layer/Mulut/tawa.png",
+        "bytes":  22249,
+        "extracted":  "02-Layer/Mulut/tawa.png"
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/02-Layer/Mulut/senyum.png",
+        "bytes":  17051,
+        "extracted":  "02-Layer/Mulut/senyum.png"
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/02-Layer/Mulut/l.png",
+        "bytes":  18550,
+        "extracted":  "02-Layer/Mulut/l.png"
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/02-Layer/Mulut/diam.png",
+        "bytes":  15962,
+        "extracted":  "02-Layer/Mulut/diam.png"
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/02-Layer/Mulut/bicara.png",
+        "bytes":  17879,
+        "extracted":  "02-Layer/Mulut/bicara.png"
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/02-Layer/Mulut/ei.png",
+        "bytes":  19900,
+        "extracted":  "02-Layer/Mulut/ei.png"
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/02-Layer/Mulut/a.png",
+        "bytes":  21181,
+        "extracted":  "02-Layer/Mulut/a.png"
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/02-Layer/Mulut/mbp.png",
+        "bytes":  16305,
+        "extracted":  "02-Layer/Mulut/mbp.png"
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/02-Layer/Mulut/fv.png",
+        "bytes":  17407,
+        "extracted":  "02-Layer/Mulut/fv.png"
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/02-Layer/Mulut/u.png",
+        "bytes":  17239,
+        "extracted":  "02-Layer/Mulut/u.png"
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/02-Layer/Rami-Telinga.svg",
+        "bytes":  10380,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/02-Layer/Mata/kaget.png",
+        "bytes":  22556,
+        "extracted":  "02-Layer/Mata/kaget.png"
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/02-Layer/Mata/nangis.png",
+        "bytes":  23179,
+        "extracted":  "02-Layer/Mata/nangis.png"
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/02-Layer/Mata/lirik.png",
+        "bytes":  16891,
+        "extracted":  "02-Layer/Mata/lirik.png"
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/02-Layer/Mata/ceria.png",
+        "bytes":  17176,
+        "extracted":  "02-Layer/Mata/ceria.png"
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/02-Layer/Mata/samping.png",
+        "bytes":  16980,
+        "extracted":  "02-Layer/Mata/samping.png"
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/02-Layer/Mata/terbuka.png",
+        "bytes":  17002,
+        "extracted":  "02-Layer/Mata/terbuka.png"
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/02-Layer/Mata/kedip.png",
+        "bytes":  16444,
+        "extracted":  "02-Layer/Mata/kedip.png"
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/02-Layer/Mata/datar.png",
+        "bytes":  16406,
+        "extracted":  "02-Layer/Mata/datar.png"
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/02-Layer/Mata/pejam.png",
+        "bytes":  17410,
+        "extracted":  "02-Layer/Mata/pejam.png"
+    },
+    {
+        "archive":  "Rami-Final-Creator-Kit.zip",
+        "entry":  "Rami/02-Layer/Mata/redup.png",
+        "bytes":  17608,
+        "extracted":  "02-Layer/Mata/redup.png"
+    },
+    {
+        "archive":  "Rami-Lab.zip",
+        "entry":  "Rami-Lab/README.md",
+        "bytes":  2689,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Lab.zip",
+        "entry":  "Rami-Lab/video-engine/scene.js",
+        "bytes":  2189,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Lab.zip",
+        "entry":  "Rami-Lab/video-engine/render.cjs",
+        "bytes":  7825,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Lab.zip",
+        "entry":  "Rami-Lab/PROMPT-OMP.txt",
+        "bytes":  2601,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Lab.zip",
+        "entry":  "Rami-Lab/data/scene.json",
+        "bytes":  847,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Lab.zip",
+        "entry":  "Rami-Lab/assets/sprites/Kepala.png",
+        "bytes":  131509,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Lab.zip",
+        "entry":  "Rami-Lab/assets/sprites/Headphone-Leher.png",
+        "bytes":  77679,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Lab.zip",
+        "entry":  "Rami-Lab/assets/sprites/Badan.png",
+        "bytes":  163620,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Lab.zip",
+        "entry":  "Rami-Lab/assets/sprites/Alis/galau.png",
+        "bytes":  17863,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Lab.zip",
+        "entry":  "Rami-Lab/assets/sprites/Alis/santai.png",
+        "bytes":  18088,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Lab.zip",
+        "entry":  "Rami-Lab/assets/sprites/Alis/mikir.png",
+        "bytes":  17765,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Lab.zip",
+        "entry":  "Rami-Lab/assets/sprites/Mulut/sedih.png",
+        "bytes":  16623,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Lab.zip",
+        "entry":  "Rami-Lab/assets/sprites/Mulut/senyum.png",
+        "bytes":  17051,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Lab.zip",
+        "entry":  "Rami-Lab/assets/sprites/Mulut/diam.png",
+        "bytes":  15962,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Lab.zip",
+        "entry":  "Rami-Lab/assets/sprites/Mata/lirik.png",
+        "bytes":  16891,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Lab.zip",
+        "entry":  "Rami-Lab/assets/sprites/Mata/terbuka.png",
+        "bytes":  17002,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Lab.zip",
+        "entry":  "Rami-Lab/assets/sprites/Mata/kedip.png",
+        "bytes":  16444,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Lab.zip",
+        "entry":  "Rami-Lab/assets/sprites/Mata/pejam.png",
+        "bytes":  17410,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Lab.zip",
+        "entry":  "Rami-Lab/assets/sprites/Mata/redup.png",
+        "bytes":  17608,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Lab.zip",
+        "entry":  "Rami-Lab/assets/Rami-Instrumental.wav",
+        "bytes":  2304078,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Lab.zip",
+        "entry":  "Rami-Lab/assets/Kafe-Hujan.png",
+        "bytes":  1542202,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Lab.zip",
+        "entry":  "Rami-Lab/assets/fonts/Noto-LICENSE.txt",
+        "bytes":  5208,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Lab.zip",
+        "entry":  "Rami-Lab/assets/fonts/OFL.txt",
+        "bytes":  4482,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Lab.zip",
+        "entry":  "Rami-Lab/assets/fonts/DMSans_700Bold.ttf",
+        "bytes":  56268,
+        "extracted":  null
+    },
+    {
+        "archive":  "Rami-Lab.zip",
+        "entry":  "Rami-Lab/assets/fonts/NotoNaskhArabic-Bold.ttf",
+        "bytes":  181192,
+        "extracted":  null
+    }
+]

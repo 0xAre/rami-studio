@@ -1,0 +1,13 @@
+node_modules/
+.venv/
+__pycache__/
+.agents/
+.claude/
+skills-lock.json
+.env*
+*.zip
+*.log
+output/
+input/
+/audit-agent-environment.md
+/laporan-persiapan-lab-video.md

@@ -1,0 +1,17 @@
+{
+  "languages": "INDONESIA  /  ARAB",
+  "hook": "Kalau rindu\nbisa bernyanyi…",
+  "x": {
+    "label": "VAR X  ·  INDONESIA",
+    "seconds": 5,
+    "sprite": "x.svg",
+    "lines": ["Di setiap nada,", "aku merindukanmu."]
+  },
+  "y": {
+    "label": "VAR Y  ·  ARAB",
+    "seconds": 7,
+    "sprite": "y.svg",
+    "lines": ["أَشْتَاقُ إِلَيْكَ فِي كُلِّ لَحْنٍ"],
+    "translation": "Aku merindukanmu di setiap melodi."
+  }
+}

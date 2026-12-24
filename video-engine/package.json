@@ -1,0 +1,18 @@
+{
+  "name": "lyric-comparison",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.tsx --public-dir=../assets",
+    "check": "tsc --noEmit",
+    "render": "node render.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.551",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.551",
+    "typescript": "5.9.3"
+  }
+}

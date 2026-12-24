@@ -1,0 +1,115 @@
+{
+  "contract_version": "v1",
+  "date": "2026-12-22",
+  "timezone": "Asia/Jakarta",
+  "episode": "01",
+  "performer": {
+    "name": "Rami",
+    "age": 22,
+    "voice": "Ngobrol langsung ke satu penonton dengan gue/lo. Hangat, sedikit ragu, bukan membaca puisi atau menyapa kerumunan."
+  },
+  "brief": {
+    "topic": "Kangen tapi takut ganggu",
+    "direction": "Inggris ke Arab",
+    "target_duration_seconds": 26,
+    "format": "Pilot memakai dua ungkapan orisinal di atas instrumental demo orisinal, bukan perbandingan dua lagu berlisensi.",
+    "material_status": "Belum ada trek pihak ketiga yang diizinkan. Jangan mengambil audio, lirik, atau rekaman pribadi dari luar proyek.",
+    "evaluation_status": "Penilaian editorial sebelum rekaman; bukan hasil uji retensi, pengukuran durasi ujaran, atau verifikasi pelafalan."
+  },
+  "criteria": {
+    "meaning": "Apakah janji hook cocok dengan kangen yang ditahan karena takut mengganggu?",
+    "spoken_flow": "Apakah Rami bisa mengucapkannya sebagai obrolan pendek tanpa tekanan kata yang dibuat-buat?",
+    "first_second": "Apakah kata awal dan gerak awal langsung memberi konteks tanpa salam atau pengantar? Penilaian ini perkiraan naskah, bukan hasil pengukuran.",
+    "payoff": "Apakah ungkapan Inggris, ungkapan Arab, dan keputusan batal menelepon membayar janji hook?"
+  },
+  "candidates": [
+    {
+      "id": "A4",
+      "category": "Relatable",
+      "text": "Pernah kangen, tapi takut ganggu?",
+      "meaning": "Paling tepat: kangen dan takut mengganggu disebut dalam satu pertanyaan tanpa mengandaikan mantan atau hubungan yang sudah putus.",
+      "spoken_flow": "Pendek dan wajar untuk gue/lo. Jeda kecil setelah kangen cukup; takut ganggu jangan dibisikkan sampai hilang kejelasannya.",
+      "first_second": "Mulai langsung pada Pernah sambil menatap lensa dan menahan ibu jari di atas ponsel. Situasi terbaca dari gestur, tanpa menunggu seluruh pertanyaan selesai.",
+      "payoff": "I almost called you. memberi tindakan yang hampir terjadi. Ungkapan Arab menjelaskan rindu sekaligus kekhawatiran mengganggu; penutup memastikan panggilan tidak jadi dilakukan.",
+      "decision": "utama",
+      "reason": "Paling dekat dengan konflik pilot dan tidak menjanjikan lagu, terjemahan literal, atau alur tambahan."
+    },
+    {
+      "id": "A1",
+      "category": "Relatable",
+      "text": "Pernah buka kontaknya, terus nggak jadi nelpon?",
+      "meaning": "Cocok dengan tindakan batal menelepon, tetapi alasan takut mengganggu baru jelas setelah ungkapan Arab.",
+      "spoken_flow": "Sedikit lebih panjang daripada A4. Baca terus nggak jadi sebagai satu aliran, bukan beberapa potongan dramatis.",
+      "first_second": "Buka pada layar kontak rekaan dengan tombol telepon yang terlihat, lalu pindah ke wajah. Gerak memberi konteks sebelum kalimat selesai.",
+      "payoff": "Ungkapan Inggris dan penutup menjawab hook secara langsung. Alternatif visual: sentuh tombol telepon pada simulasi, lalu batalkan sebelum ada sambungan; jangan melakukan panggilan sungguhan.",
+      "decision": "cadangan",
+      "reason": "Pilih bila adegan tombol telepon lalu batal lebih terbaca daripada gestur ragu pada A4. Bukan hook kedua yang ditambahkan ke cut utama."
+    },
+    {
+      "id": "B3",
+      "category": "Galau",
+      "text": "Kadang yang dikangenin cuma suara ‘halo’.",
+      "meaning": "Masih dekat dengan kangen menelepon, tetapi menggeser pusat cerita ke suara seseorang, bukan takut mengganggunya.",
+      "spoken_flow": "Lancar bila halo diucapkan biasa. Penghayatan berlebihan mudah membuatnya terdengar seperti narasi puitis.",
+      "first_second": "Kadang memberi suasana, tetapi konteks panggilan belum sejelas A1 atau pertanyaan A4. Ponsel bisa membantu tanpa menambahkan suara orang lain.",
+      "payoff": "Pilot tidak memperdengarkan halo. Tanpa materi tambahan, janji tentang suara kurang terbayar; jangan menambah rekaman demi mempertahankan hook ini.",
+      "decision": "tidak dipilih",
+      "reason": "Tema berdekatan, tetapi payoff pilot lebih tepat tentang menahan tindakan daripada mendengar sapaan."
+    },
+    {
+      "id": "E2",
+      "category": "Komedi ringan",
+      "text": "Playlist gue lebih jujur daripada chat gue.",
+      "meaning": "Mengarah ke perbedaan isi playlist dan pesan, bukan niat menelepon yang ditahan.",
+      "spoken_flow": "Alami jika dibaca datar dengan senyum ketahuan. Punchline jangan dibantu efek tawa.",
+      "first_second": "Playlist gue langsung memberi objek, tetapi menjanjikan konteks mendengar lagu yang tidak menjadi materi pilot ini.",
+      "payoff": "Instrumental demo dan dua ungkapan tidak memperlihatkan perbandingan playlist dengan chat. Isi perlu berubah cukup banyak untuk membayarnya.",
+      "decision": "tidak dipilih",
+      "reason": "Nada lucu dan janji playlist mengalihkan fokus dari keraguan yang tenang. Simpan untuk episode dengan materi yang sesuai."
+    },
+    {
+      "id": "F5",
+      "category": "Cerita mini",
+      "text": "Gue ngetik ‘apa kabar’, terus gue hapus.",
+      "meaning": "Sama-sama ingin menghubungi lalu urung, tetapi medianya pesan teks, bukan telepon.",
+      "spoken_flow": "Wajar sebagai cerita ke penonton. Apa kabar cukup diucapkan seperti sedang mencoba kata, tanpa suara karakter kedua.",
+      "first_second": "Gue ngetik bisa langsung dibantu gerak mengetik, tetapi perlu layar teks rekaan dan mengubah visual utama pilot.",
+      "payoff": "I almost called you. berpindah dari mengetik ke menelepon. Penonton perlu jembatan tambahan agar tidak terasa seperti dua adegan berbeda.",
+      "decision": "tidak dipilih",
+      "reason": "Konfliknya dekat, tetapi A4 dan A1 menjaga kesatuan tindakan tanpa menambah penjelasan dalam durasi pendek."
+    }
+  ],
+  "selection": {
+    "main_hook": "A4",
+    "alternate_hook": "A1",
+    "selected_energy": 2,
+    "main_opening_action": "Rami menatap lensa sambil memegang ponsel. Ibu jari berhenti sebelum menyentuh layar; tidak ada panggilan nyata.",
+    "alternate_opening_action": "Rami sudah membawa layar kontak ke dekat wajah, lalu bertanya ke penonton. Jempol tertahan tanpa menekan panggil.",
+    "intro": "Dalam bahasa Inggris, kira-kira begini.",
+    "english_sample": "I almost called you.",
+    "bridge": "Kalau diungkapin dalam bahasa Arab…",
+    "arabic_sample": "أَشْتَاقُ إِلَيْكِ، لَكِنِّي أَخْشَى أَنْ أُزْعِجَكِ",
+    "ending": "Ujung-ujungnya, nggak jadi nelpon.",
+    "ending_optional": true,
+    "ending_note": "Gunakan bila ada ruang dalam tempo alami. Jika ditiadakan, keputusan batal menelepon tetap harus terbaca dari aksi meletakkan ponsel; jangan mempercepat ungkapan Arab untuk memaksakan penutup.",
+    "bank_usage": "Pilih satu intro, satu bridge, dan paling banyak satu ending. Array adalah pilihan, bukan kalimat yang wajib dibaca seluruhnya.",
+    "meaning_note": "Dua contoh adalah ungkapan orisinal bertema sama, bukan pasangan terjemahan literal. Inggris berarti hampir menelepon; Arab mengungkapkan rindu dan takut mengganggu. Bentuk إِلَيْكِ dan أُزْعِجَكِ menyapa seorang perempuan. Jangan menyebutnya kutipan lagu, padanan persis, atau perbedaan budaya yang sudah terbukti.",
+    "subtitle_note": "Pisahkan label ungkapan Inggris dan ungkapan Arab. Jika memberi arti Indonesia untuk Arab, gunakan: Gue kangen sama lo, tapi gue takut ganggu lo. Jangan memasang I almost called you. sebagai terjemahan teks Arab.",
+    "timing_note": "Sekitar 26 detik adalah sasaran produksi. Belum ada rekaman atau render yang diukur; beri ruang untuk ujaran Arab dan jeda reaksi, bukan tambahan sapaan atau ajakan mengikuti akun."
+  },
+  "history": [
+    {
+      "episode": "01",
+      "hook": "A4"
+    }
+  ],
+  "history_status": "Catatan pilihan produksi pilot, bukan bukti episode sudah direkam atau diterbitkan.",
+  "last_five_published_hooks": [],
+  "repetition_policy": {
+    "window": 5,
+    "rule": "Jika dua hook sama baik dalam kecocokan makna, keluwesan ujaran, pembuka, dan payoff, pilih ID yang tidak muncul dalam lima episode terbit terakhir.",
+    "tie_break": "Jika keduanya belum dipakai atau sama-sama ada di jendela riwayat, dahulukan kategori yang lebih jarang muncul, lalu kecocokan aksi visual. Jangan memaksakan variasi yang membuat janji hook meleset.",
+    "pilot_application": "Riwayat terbit masih kosong. A4 dipilih karena kecocokan tertinggi; A1 disimpan sebagai cadangan dan belum dicatat sebagai hook terpakai.",
+    "update_rule": "Setelah publikasi nyata, tambahkan episode dan hook final ke riwayat terbit, pertahankan paling banyak lima entri terbaru secara kronologis. Jika cut final memakai cadangan A1, ubah pilihan episode 01 agar hanya satu hook final tercatat."
+  }
+}

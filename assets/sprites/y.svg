@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 620">
+<g stroke="#302623" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+<path fill="#fff7df" d="M448 545Q557 565 542 394C537 338 602 343 608 392Q641 610 441 591Z"/>
+<path fill="#e89058" d="M543 403C535 338 603 340 610 408Q575 383 543 403Z"/>
+<path fill="#fff7df" d="M222 342Q135 432 152 535C85 530 77 593 140 593H491C532 593 537 540 479 534Q498 428 414 344Z"/>
+<path fill="#f1d6ad" stroke="none" d="M203 404L437 390Q397 491 294 490Z"/>
+<path fill="none" d="M208 496Q228 481 228 523V589M409 495Q394 481 394 524V589M171 590V573M304 589V571M330 589V571M454 590V573"/>
+<path fill="#c95737" d="M351 400Q380 468 428 532L470 493Q423 430 421 388Z"/>
+<path fill="#db6742" d="M158 347Q148 405 182 418Q313 482 449 417Q485 399 460 352Z"/>
+<path fill="none" stroke="#ffbb76" stroke-width="6" d="M215 411Q285 437 349 422M416 496L449 470"/>
+<path fill="#244d4a" d="M88 263C45 -49 570 -49 536 263L505 254C515 2 110 2 120 253Z"/>
+<path fill="#fff7df" d="M117 211Q116 120 150 63Q170 40 257 124Q306 111 369 124Q453 40 474 65Q507 127 503 211C582 389 448 402 312 402C176 402 41 377 117 211Z"/>
+<path fill="#edaa84" stroke="none" d="M148 160Q150 112 165 95L218 141ZM409 139L458 95Q474 127 475 161Z"/>
+<path fill="#e89058" stroke="none" d="M267 127Q280 181 291 129L303 124Q316 204 327 125L342 125Q352 181 364 128Q322 117 267 127Z"/>
+<g fill="#326864"><rect x="65" y="215" width="80" height="132" rx="37"/><rect x="478" y="215" width="80" height="132" rx="37"/></g>
+<path stroke="#ffcd7e" stroke-width="7" d="M91 258V303M532 258V303"/>
+<path fill="none" stroke-width="12" d="M202 259Q231 220 262 259M360 259Q391 220 420 259"/>
+<path fill="#302623" d="M300 275H322L311 284Z"/>
+<path fill="#652f2a" stroke-width="8" d="M270 298Q311 317 352 298C345 375 277 375 270 298Z"/>
+<path fill="#fc9a88" stroke="none" d="M285 331Q311 310 337 331Q312 370 285 331Z"/>
+<path fill="none" stroke-width="7" d="M185 299L132 287M188 318L136 331M437 299L490 287M435 318L489 331"/>
+<path stroke="#f1a687" stroke-width="17" d="M213 299H237M385 299H409"/>
+</g></svg>
